@@ -33,7 +33,7 @@ Beyond the brief, I also added:
 
 ### Screenshot
 
-![Screenshot of the article preview component](./screenshot.png)
+[Screenshot of the article preview component](./screenshot.png)
 
 ### Links
 
