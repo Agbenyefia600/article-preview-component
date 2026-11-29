@@ -33,7 +33,11 @@ Beyond the brief, I also added:
 
 ### Screenshot
 
+<<<<<<< HEAD
 ![Screenshot of the article preview component](./screenshot.jpg)
+=======
+[Screenshot of the article preview component](./screenshot.png)
+>>>>>>> 4adf5781a57a650bda9c17e72d1003025f9e0044
 
 ### Links
 
